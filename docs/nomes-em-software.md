@@ -29,6 +29,10 @@ Só escapam os nomes que uma linguagem ou ferramenta exige:
 - A regra "somente minúsculas" vale para a descrição. A sigla do projeto e os selos `_APROVADO` e `_OFICIAL` ficam em maiúsculas, como nos exemplos do guia.
 - Siglas dos apps: `KLIP`, `NYTE`, `LYST`, `TAWK`, `SKAN`.
 
+## Nome de repositório
+
+Em inglês, em kebab-case, de duas a três palavras: `software-specs`. Os repositórios que já existem mantêm o nome.
+
 ## O que já existe
 
 Arquivos internos de um app, que ninguém vê, não precisam seguir o guia. Nomes já gravados em aparelhos e em repositórios de dados não são trocados, para não quebrar vínculos: o padrão vale do momento da adoção em diante.

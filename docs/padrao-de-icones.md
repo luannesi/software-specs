@@ -33,7 +33,7 @@ App novo: propor três símbolos que ainda não estejam em uso e deixar o Luan e
 - Fundo sempre `#0B0B0B`, nos dois temas e em qualquer estado.
 - O estado aparece no símbolo: em linha `#D9D9D6` quando desligado, todo preenchido de branco quando ligado.
 - Símbolo próprio, que não se confunda com o de outro app da família.
-- Aprovados: Nyte = `moon`, Klip (nota de voz) = `audio-waveform`.
+- Todo app tem um widget de um toque para a ação mais rápida: Klip `audio-waveform`, Nyte `moon`, Lyst `list-plus`, Tawk `mic`, Skan `camera`.
 
 ## Interface
 

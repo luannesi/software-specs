@@ -34,5 +34,6 @@ Instala ao lado da normal, com o nome "… teste", e fica no release **teste** d
 
 ## Pontos iguais em todos
 
+- **Tela inicial** com o mesmo desenho, sem exceção: `MainScreen` e `ZenHome`, da base comum. Sem abas, menu lateral ou botão flutuante. Veja [modos de uso](modos-de-uso.md).
 - **Ajustes** é uma tela, aberta pela engrenagem no canto superior direito. Modo primeiro, aparência em seguida.
 - Lista agrupada por dia. Tocar abre, segurar mostra opções, arrastar exclui com Desfazer.

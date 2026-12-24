@@ -26,6 +26,8 @@
 
 - Ficam no aparelho. Nada sai dele sem a pessoa pedir.
 - Funciona sem internet e sem conta.
+- Texto em imagem é lido no próprio celular, com o modelo dentro do app. Biblioteca que manda estatísticas de uso tem esse envio desligado.
+- A busca acha o conteúdo, não só o título, sem diferenciar acento, e mostra o trecho.
 - Atualizar nunca perde dados: formato novo continua lendo o antigo, e há teste para isso.
 
 ## Versão de teste

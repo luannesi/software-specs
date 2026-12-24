@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.0] - 2026-12-24
+
+- Texto em imagem é lido no próprio celular, sem envio de estatísticas.
+- A busca acha o conteúdo e mostra o trecho.
+
 ## [1.1.0] - 2026-12-23
 
 - A mesma tela inicial em todos os apps, sem exceção.

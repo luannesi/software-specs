@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.3.1] - 2026-12-24
+
+- Símbolos dos widgets: Tawk `circle-dot` e Skan `scan-line`.
+
 ## [1.3.0] - 2026-12-24
 
 - Apps que enviam conteúdo uns aos outros.

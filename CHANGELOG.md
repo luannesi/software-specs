@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.4.0] - 2026-12-24
+
+- Cópia de segurança em um repositório privado por app.
+- Nomes dos repositórios: `<app>-app` para o código e `<app>-data` para os dados.
+- Autoria: Luan como autor e Claude como coautor em todo commit.
+
 ## [1.3.1] - 2026-12-24
 
 - Símbolos dos widgets: Tawk `circle-dot` e Skan `scan-line`.

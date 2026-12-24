@@ -30,6 +30,18 @@
 - A busca acha o conteúdo, não só o título, sem diferenciar acento, e mostra o trecho.
 - Atualizar nunca perde dados: formato novo continua lendo o antigo, e há teste para isso.
 
+## Apps que conversam
+
+- Compartilhar abre a janela `SendTo`, da base comum: primeiro os apps da família instalados, no fim os outros do celular.
+- O envio usa o Compartilhar do Android. Nenhum app lê os dados do outro.
+- App novo que receba algo entra em `FamilyApp` e no manifesto da base.
+
+## Sincronizar entre pessoas
+
+- Sem servidor próprio: um repositório privado do GitHub, com chave limitada a ele. O app recusa repositório público.
+- Juntar versões dá o mesmo resultado em qualquer ordem. Excluir também é uma edição.
+- A chave fica só no celular, fora do backup.
+
 ## Versão de teste
 
 Instala ao lado da normal, com o nome "… teste", e fica no release **teste** de cada repositório. Uma versão de teste atualiza a outra.

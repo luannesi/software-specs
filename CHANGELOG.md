@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.3.0] - 2026-12-24
+
+- Apps que enviam conteúdo uns aos outros.
+- Regras para sincronizar entre pessoas.
+
 ## [1.2.0] - 2026-12-24
 
 - Texto em imagem é lido no próprio celular, sem envio de estatísticas.

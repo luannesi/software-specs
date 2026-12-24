@@ -2,11 +2,11 @@
 
 | App | Faz | Repositório | Identificador |
 |---|---|---|---|
-| **Klip** | Guarda links, textos e imagens de outros apps | `coletas-app` | `br.luan.coletas` |
-| **Nyte** | Escurece a tela além do mínimo | `night-app` | `app.crepusculo` |
-| **Lyst** | Listas de compras | `app-listas` | `com.applistas` |
-| **Tawk** | Transcreve e organiza reuniões | `snow-flakes-app` | `com.snowflakes.notes` |
-| **Skan** | Digitaliza documentos e fotos | `scancam-app` | `br.luan.scancam` |
+| **Klip** | Guarda links, textos e imagens de outros apps | `klip-app` | `br.luan.coletas` |
+| **Nyte** | Escurece a tela além do mínimo | `nyte-app` | `app.crepusculo` |
+| **Lyst** | Listas de compras | `lyst-app` | `com.applistas` |
+| **Tawk** | Transcreve e organiza reuniões | `tawk-app` | `com.snowflakes.notes` |
+| **Skan** | Digitaliza documentos e fotos | `skan-app` | `br.luan.scancam` |
 
 ## Nomes
 
@@ -35,6 +35,12 @@
 - Compartilhar abre a janela `SendTo`, da base comum: primeiro os apps da família instalados, no fim os outros do celular.
 - O envio usa o Compartilhar do Android. Nenhum app lê os dados do outro.
 - App novo que receba algo entra em `FamilyApp` e no manifesto da base.
+
+## Cópia de segurança
+
+- App que guarda conteúdo da pessoa oferece cópia em um repositório privado dela no GitHub, desligada por padrão. Código e tela vêm da base: `RepoCopy` e `RepoCopyPage`.
+- Um repositório por app, sempre privado: `klip-data`, `lyst-data`, `tawk-data` e `skan-data`. O código fica em `<app>-app`.
+- Nunca juntar dados de apps diferentes no mesmo repositório: uma chave compartilhada abriria tudo.
 
 ## Sincronizar entre pessoas
 

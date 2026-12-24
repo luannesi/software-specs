@@ -5,6 +5,7 @@
 - A `main` está sempre pronta para publicar. Nada entra nela sem pull request e CI verde.
 - Branch curta, com o tipo na frente: `feat/assunto`, `fix/assunto`, `docs/assunto`, `chore/assunto`.
 - Commits em português, no padrão [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/), um assunto por commit.
+- O autor do commit é o Luan (`Luan Nesi <10261330+luannesi@users.noreply.github.com>`), e o Claude entra como coautor, na última linha da mensagem: `Co-Authored-By: Claude <noreply@anthropic.com>`.
 
 ## Versões
 
@@ -15,7 +16,7 @@
 
 | Arquivo | Conteúdo |
 |---|---|
-| `README.md` | O que é, como instalar, como desenvolver |
+| `README.md` | O que é, como instalar, como desenvolver e a autoria |
 | `CHANGELOG.md` | Mudanças por versão |
 | `CONTRIBUTING.md` | Regras de quem contribui |
 | `CLAUDE.md` | O que um agente precisa ler antes de mudar algo |

@@ -28,3 +28,7 @@ Regras obrigatórias para todo software que eu desenvolver, sozinho ou com um ag
 ## Como mudar uma regra
 
 Abra um pull request aqui, com o motivo. Depois de aprovado, leve a mudança aos projetos. Se um projeto e este repositório divergirem, vale o que está aqui.
+
+## Autoria
+
+Luan Nesi, com o Claude (Anthropic) como coautor.

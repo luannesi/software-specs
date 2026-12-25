@@ -1,34 +1,38 @@
-# Especificações de software
+# Software specifications
 
-Regras obrigatórias para todo software que eu desenvolver, sozinho ou com um agente. Um projeto só foge delas com um ADR que explique o motivo.
+Mandatory rules for all software I develop, on my own or with an AI agent. A project may deviate from them only through an ADR that explains why.
 
-## Valem para qualquer software
+## Apply to all software
 
-| Especificação | Trata de |
+| Specification | Covers |
 |---|---|
-| [Guia de nomenclatura](docs/guia-nomenclatura-arquivos.md) | Nome de todo arquivo: temporal ou evergreen |
-| [Nomes em software](docs/nomes-em-software.md) | Como o guia se aplica a código, e as exceções permitidas |
-| [Fluxo de trabalho](docs/fluxo-de-trabalho.md) | Branches, commits, versões, CI, decisões e segredos |
-| [Estilo visual](docs/estilo-visual.md) | Cores, texto, espaço, componentes e redação |
+| [File naming guide](docs/file-naming-guide.md) | The name of every file: temporal or evergreen |
+| [Names in software projects](docs/names-in-software.md) | How the guide applies to code, and the allowed exceptions |
+| [Development workflow](docs/development-workflow.md) | Branches, commits, versions, CI, decisions, and secrets |
+| [Visual style](docs/visual-style.md) | Colors, typography, spacing, components, and copywriting |
 
-## Valem para a família de apps Android
+## Apply to the Android app family
 
-| Especificação | Trata de |
+| Specification | Covers |
 |---|---|
-| [Família de apps](docs/familia-de-apps.md) | Klip, Nyte, Lyst, Tawk e Skan: nomes, base comum, Kotlin e dados |
-| [Modos de uso](docs/modos-de-uso.md) | Zen, Minimal e Pro, e o esqueleto de cada um |
-| [Padrão de ícones](docs/padrao-de-icones.md) | Ícone do app, da interface e dos widgets |
+| [App family](docs/app-family.md) | Klip, Nyte, Lyst, Tawk, and Skan: names, shared base, Kotlin, and data |
+| [Usage modes](docs/usage-modes.md) | Zen, Minimal, and Pro, and the layout of each one |
+| [Icon standard](docs/icon-standard.md) | App, interface, and widget icons |
 
-## Como usar em um projeto
+## Using the specifications in a project
 
-1. No `CLAUDE.md` ou `AGENTS.md` do projeto, mande ler este repositório antes de mudar qualquer coisa.
-2. Copie `ferramentas/conferir-nomes.py` e rode na CI.
-3. Registre em `docs/adr` toda decisão que uma pessoa nova no projeto precisaria conhecer.
+1. In the project's `CLAUDE.md` or `AGENTS.md`, instruct agents to read this repository before changing anything.
+2. Copy `ferramentas/conferir-nomes.py` (the file name checker) and run it in CI.
+3. Record in `docs/adr` every decision a newcomer to the project would need to know.
 
-## Como mudar uma regra
+## Changing a rule
 
-Abra um pull request aqui, com o motivo. Depois de aprovado, leve a mudança aos projetos. Se um projeto e este repositório divergirem, vale o que está aqui.
+Open a pull request here and state the reason. Once it is approved, roll the change out to the projects. If a project and this repository disagree, this repository wins.
 
-## Autoria
+## Language
 
-Luan Nesi, com o Claude (Anthropic) como coautor.
+Documentation, commit messages, and release notes are written in American English. The apps' user interface is in Brazilian Portuguese, and some tool, folder, and identifier names are still in Portuguese.
+
+## Authorship
+
+Luan Nesi, with Claude (Anthropic) as co-author.

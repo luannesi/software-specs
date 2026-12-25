@@ -1,4 +1,4 @@
-name: Verificar nomes
+name: Check names
 
 on:
   pull_request:
@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 jobs:
-  nomes:
+  names:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

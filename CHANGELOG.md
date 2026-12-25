@@ -1,32 +1,42 @@
 # Changelog
 
+## [2.0.0] - 2026-12-25
+
+- Documentation in American English, with document file names in English.
+- Repositories are public. Signing keys and personal email addresses never enter the history.
+- Every version merged into `main` is published as a GitHub release with an installable APK.
+
+## [1.4.1] - 2026-12-25
+
+- Test builds use the same name as the regular app.
+
 ## [1.4.0] - 2026-12-24
 
-- Cópia de segurança em um repositório privado por app.
-- Nomes dos repositórios: `<app>-app` para o código e `<app>-data` para os dados.
-- Autoria: Luan como autor e Claude como coautor em todo commit.
+- Backup to one private repository per app.
+- Repository names: `<app>-app` for code and `<app>-data` for data.
+- Authorship: Luan as author and Claude as co-author on every commit.
 
 ## [1.3.1] - 2026-12-24
 
-- Símbolos dos widgets: Tawk `circle-dot` e Skan `scan-line`.
+- Widget symbols: Tawk `circle-dot` and Skan `scan-line`.
 
 ## [1.3.0] - 2026-12-24
 
-- Apps que enviam conteúdo uns aos outros.
-- Regras para sincronizar entre pessoas.
+- Apps that send content to one another.
+- Rules for syncing between people.
 
 ## [1.2.0] - 2026-12-24
 
-- Texto em imagem é lido no próprio celular, sem envio de estatísticas.
-- A busca acha o conteúdo e mostra o trecho.
+- Text in images is recognized on the device, with no usage statistics sent.
+- Search matches the content and shows the matching excerpt.
 
 ## [1.1.0] - 2026-12-23
 
-- A mesma tela inicial em todos os apps, sem exceção.
-- Todo app tem um widget de um toque.
+- The same home screen in every app, with no exceptions.
+- Every app has a one-tap widget.
 
 ## [1.0.0] - 2026-12-23
 
-- Guia de nomenclatura de arquivos e sua aplicação em software.
-- Fluxo de trabalho, estilo visual, família de apps, modos Zen, Minimal e Pro e padrão de ícones.
-- Conferidor de nomes para usar na CI.
+- File naming guide and its application to software.
+- Development workflow, visual style, app family, Zen, Minimal, and Pro modes, and icon standard.
+- File name checker for CI.

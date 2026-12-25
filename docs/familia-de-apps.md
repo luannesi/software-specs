@@ -50,7 +50,7 @@
 
 ## Versão de teste
 
-Instala ao lado da normal, com o nome "… teste", e fica no release **teste** de cada repositório. Uma versão de teste atualiza a outra.
+Instala ao lado da normal, com o mesmo nome e outro identificador (`.teste`), e fica no release **teste** de cada repositório. Uma versão de teste atualiza a outra.
 
 ## Pontos iguais em todos
 

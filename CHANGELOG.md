@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.0] - 2026-12-26
+
+- Buuk joins the app family: name, icon, and usage modes.
+
 ## [2.0.0] - 2026-12-25
 
 - Documentation in American English, with document file names in English.

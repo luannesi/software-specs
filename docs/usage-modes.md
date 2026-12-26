@@ -17,6 +17,7 @@ The layout applies to every app, with no exceptions. None has tabs, a side menu,
 | Lyst | How many items are left | List items | Lists | Add | Share and options | Your lists |
 | Tawk | Latest note | Notes by day | New note | Record | Ask the meetings | Folders |
 | Skan | Latest document | Documents by day | Multiple items | Scan | Import from gallery | Favorites and folders |
+| Buuk | Minutes read today | My texts and curiosities | Add | Read now | Progress | Mine, curiosities, and unread |
 
 - New installs start in Minimal. Users updating from a version without modes start in Pro.
 - Switching modes never erases data or settings: whatever leaves the screen remains stored.

@@ -7,14 +7,15 @@
 | **Lyst** | Shopping lists | `lyst-app` | `com.applistas` |
 | **Tawk** | Transcribes and organizes meetings | `tawk-app` | `com.snowflakes.notes` |
 | **Skan** | Scans documents and photos | `skan-app` | `br.luan.scancam` |
+| **Buuk** | Practices reading and measures speed and comprehension | `buuk-app` | `br.luan.leitura` |
 
 Published builds append `.teste` to the identifier. The suffix is historical and stays, because changing it would force users to uninstall and lose their data.
 
 ## Names
 
-- Four letters: an altered spelling of a short English word that suggests the function: clip, night, list, talk, scan.
+- Four letters: an altered spelling of a short English word that suggests the function: clip, night, list, talk, scan, book.
 - An initial not used by another app.
-- New app: propose three to five names, flag known trademark conflicts, and let Luan choose. Lyst and Tawk are already company names: check before publishing to a store.
+- New app: propose three to five names, flag known trademark conflicts, and let Luan choose. Lyst and Tawk are already company names, and a book summary app is already called Buuk: check before publishing to a store.
 - The visible name may change. The internal identifier never does: changing it forces an uninstall and erases data.
 
 ## Technology

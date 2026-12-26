@@ -15,7 +15,7 @@ Mandatory rules for all software I develop, on my own or with an AI agent. A pro
 
 | Specification | Covers |
 |---|---|
-| [App family](docs/app-family.md) | Klip, Nyte, Lyst, Tawk, and Skan: names, shared base, Kotlin, and data |
+| [App family](docs/app-family.md) | Klip, Nyte, Lyst, Tawk, Skan, and Buuk: names, shared base, Kotlin, and data |
 | [Usage modes](docs/usage-modes.md) | Zen, Minimal, and Pro, and the layout of each one |
 | [Icon standard](docs/icon-standard.md) | App, interface, and widget icons |
 
